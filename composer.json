@@ -1,0 +1,22 @@
+{
+    "name": "harol_david/bienesraices_inicio",
+    "description": "Creando un proyecto con programacion orientada a objetos",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Harol Tapias",
+            "email": "correo@correo.com"
+        }
+    ],
+    "require": {
+        "intervention/image": "^4.4",
+        "phpmailer/phpmailer": "^7.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Model\\": "./models",
+            "MVC\\": "./",
+            "Controllers\\": "./controllers"
+        }
+    }
+}

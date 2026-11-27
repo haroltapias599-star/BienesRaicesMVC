@@ -1,0 +1,57 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+@use 'sass:color';
+
+.dark-mode{
+    background-color: color.adjust(v.$grisOscuro, $lightness: -10%);
+
+    p{
+        color: v.$blanco;
+    }
+    h1,h2,h3,h4,a{
+        color: v.$gris;
+    }
+
+    .anuncio, .resumen-propiedad{
+        background-color: v.$grisOscuro;
+        border: 1px solid v.$gris;
+
+        .precio{
+            color: v.$verde;
+        }
+
+        .icono{
+            filter: invert(100%);
+        }
+    }
+
+    .texto-nosotros blockquote{
+        color: v.$blanco;
+        
+    }
+
+    // Formulario de contacto (dentro de .dark-mode)
+    .formulario{
+        label,legend,p{
+            color: v.$gris;
+        }
+
+        input:not([type="submit"]),
+        textarea,
+        select{
+            background-color: v.$grisOscuro;
+            border: 1px solid v.$gris;
+            color: v.$blanco;
+
+            &::placeholder{
+                color: v.$gris;
+            }
+        }
+
+        // Iconos del calendario y reloj visibles en fondo oscuro
+        input[type="date"],
+        input[type="time"]{
+            color-scheme: dark;
+        }
+    }
+}
